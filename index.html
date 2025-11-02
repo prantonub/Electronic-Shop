@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronic Shop | Home</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f8f9fa;
+            /* Light gray background */
+        }
+
+        .top-navbar {
+            background-color: #e9ecef !important;
+            font-size: 0.9rem;
+        }
+
+        .navbar-brand span {
+            font-family: 'Merriweather', serif;
+            font-weight: 700;
+        }
+
+        .hero-section {
+            min-height: 400px;
+            display: flex;
+            align-items: center;
+        }
+
+        /* Product card subtle hover effect */
+        .product-card {
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1) !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="top-navbar d-flex justify-content-between align-items-center p-2">
+        <p class="mb-0 text-dark fw-bold">WELCOME TO OUR SHOP</p>
+        <div class="icons">
+            <span style="color:black; margin-right: 10px;">🥰 Welcome, User</span>
+            <a href="#" style="color:black; margin-right: 10px;"><i class="fas fa-box"></i> My Orders</a>
+            <a href="#" style="color:black; margin-right: 10px;"><i class="fas fa-shopping-cart"></i> My Cart</a>
+            <a href="#" style="color:black;"><img src="./images/register.png" alt="Logout" width="18px"> Logout</a>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm" style="background-color: #4b0082;">
+        <div class="container-fluid container">
+            <a class="navbar-brand" href="#">
+                <img src="./images/logo.png" alt="Logo" width="30" height="24" class="d-inline-block align-text-top">
+                <span style="font-family: 'Merriweather', serif; font-weight: 700;">Electronic Shop</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                </ul>
+                <form class="d-flex" id="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-outline-light" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero-section text-center py-5"
+        style="background-image: url('./images/background.png'); background-size: cover; background-position: center; color: white;">
+        <div class="container">
+            <h1 class="display-3" style="font-weight: 700; text-shadow: 2px 2px 4px rgba(0,0,0,0.7);">Power Up Your Life
+            </h1>
+            <p class="lead" style="text-shadow: 1px 1px 3px rgba(0,0,0,0.7);">Discover the latest gadgets and appliances
+                at unbeatable prices.</p>
+            <a href="#products-section" class="btn btn-warning btn-lg mt-3" style="font-weight: bold;">Shop Now <i
+                    class="fas fa-arrow-right"></i></a>
+        </div>
+    </div>
+
+    <hr class="my-5">
+
+    <div id="products-section" class="container my-5">
+        <div class="container bg-white shadow-sm p-4 rounded">
+            <h2 class="text-center mb-5" style="color: #4b0082; font-weight: 700;">Featured Products
+            </h2>
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+
+                <div class="col">
+                    <div class="card h-100 product-card shadow-sm border">
+                        <img src="./images/pr7.png" class="card-img-top p-3" alt="Gaming PC Case">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-dark">Gaming PC Rig</h5>
+                            <div class="star mb-2 text-warning">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                            <h4 class="text-danger">$1199.99</h4>
+                            <button type="button" class="btn btn-dark mt-2"><i class="fa fa-cart-shopping"></i> Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 product-card shadow-sm border">
+                        <img src="./images/iphone 13 pro.png" class="card-img-top p-3" alt="Smartphone">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-dark">Iphone 13 Pro Max</h5>
+                            <div class="star mb-2 text-warning">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                            <h4 class="text-danger">$799.00</h4>
+                            <button type="button" class="btn btn-dark mt-2"><i class="fa fa-cart-shopping"></i> Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 product-card shadow-sm border">
+                        <img src="./images/h1.png" class="card-img-top p-3" alt="Wireless Headphones">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-dark">Wireless Headphones</h5>
+                            <div class="star mb-2 text-warning">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><i
+                                    class="fa-regular fa-star"></i>
+                            </div>
+                            <h4 class="text-danger">$99.99</h4>
+                            <button type="button" class="btn btn-dark mt-2"><i class="fa fa-cart-shopping"></i> Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 product-card shadow-sm border">
+                        <img src="./images/pr4.png" class="card-img-top p-3" alt="Refrigerator">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-dark">Modern Refrigerator</h5>
+                            <div class="star mb-2 text-warning">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-regular fa-star"></i>
+                            </div>
+                            <h4 class="text-danger">$499.50</h4>
+                            <button type="button" class="btn btn-dark mt-2"><i class="fa fa-cart-shopping"></i> Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 product-card shadow-sm border">
+                        <img src="./images/laptop2.png" class="card-img-top p-3" alt="Laptop">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-dark">HP Laptop</h5>
+                            <div class="star mb-2 text-warning">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><i
+                                    class="fa-regular fa-star"></i>
+                            </div>
+                            <h4 class="text-danger">$650.00</h4>
+                            <button type="button" class="btn btn-dark mt-2"><i class="fa fa-cart-shopping"></i> Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 product-card shadow-sm border">
+                        <img src="./images/w1.png" class="card-img-top p-3" alt="Smartwatch">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-dark">Sport Smartwatch</h5>
+                            <div class="star mb-2 text-warning">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                            <h4 class="text-danger">$149.99</h4>
+                            <button type="button" class="btn btn-dark mt-2"><i class="fa fa-cart-shopping"></i> Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 product-card shadow-sm border">
+                        <img src="./images/phone2.png" class="card-img-top p-3" alt="Smart Speaker">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-dark">Smart Home Speaker</h5>
+                            <div class="star mb-2 text-warning">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i
+                                    class="fa-regular fa-star"></i>
+                            </div>
+                            <h4 class="text-danger">$49.99</h4>
+                            <button type="button" class="btn btn-dark mt-2"><i class="fa fa-cart-shopping"></i> Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 product-card shadow-sm border">
+                        <img src="./images/dslr camera.png" class="card-img-top p-3" alt="DSLR Camera">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-dark">Professional DSLR</h5>
+                            <div class="star mb-2 text-warning">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                            <h4 class="text-danger">$1499.00</h4>
+                            <button type="button" class="btn btn-dark mt-2"><i class="fa fa-cart-shopping"></i> Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 product-card shadow-sm border">
+                        <img src="./images/a1.png" class="card-img-top p-3" alt="Gaming Monitor">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-dark">Apple airpod</h5>
+                            <div class="star mb-2 text-warning">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-regular fa-star"></i>
+                            </div>
+                            <h4 class="text-danger">$349.99</h4>
+                            <button type="button" class="btn btn-dark mt-2"><i class="fa fa-cart-shopping"></i> Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 product-card shadow-sm border">
+                        <img src="./images/pr11.png" class="card-img-top p-3" alt="Tablet">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-dark">Gaming Mouse</h5>
+                            <div class="star mb-2 text-warning">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><i
+                                    class="fa-regular fa-star"></i>
+                            </div>
+                            <h4 class="text-danger">$599.00</h4>
+                            <button type="button" class="btn btn-dark mt-2"><i class="fa fa-cart-shopping"></i> Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 product-card shadow-sm border">
+                        <img src="./images/drone.png" class="card-img-top p-3" alt="Drone">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-dark">4K Aerial Drone</h5>
+                            <div class="star mb-2 text-warning">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                            <h4 class="text-danger">$850.00</h4>
+                            <button type="button" class="btn btn-dark mt-2"><i class="fa fa-cart-shopping"></i> Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 product-card shadow-sm border">
+                        <img src="./images/pr3.png" class="card-img-top p-3" alt="Microwave">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-dark">Smart Microwave Oven</h5>
+                            <div class="star mb-2 text-warning">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i
+                                    class="fa-regular fa-star"></i>
+                            </div>
+                            <h4 class="text-danger">$129.99</h4>
+                            <button type="button" class="btn btn-dark mt-2"><i class="fa fa-cart-shopping"></i> Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 product-card shadow-sm border">
+                        <img src="./images/c1.png" class="card-img-top p-3" alt="Vacuum Cleaner">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-dark">Gaming Laptop</h5>
+                            <div class="star mb-2 text-warning">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                            <h4 class="text-danger">$299.00</h4>
+                            <button type="button" class="btn btn-dark mt-2"><i class="fa fa-cart-shopping"></i> Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 product-card shadow-sm border">
+                        <img src="./images/RGB.png" class="card-img-top p-3" alt="E-Reader">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-dark">RGB Keyboard</h5>
+                            <div class="star mb-2 text-warning">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-regular fa-star"></i>
+                            </div>
+                            <h4 class="text-danger">$89.99</h4>
+                            <button type="button" class="btn btn-dark mt-2"><i class="fa fa-cart-shopping"></i> Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 product-card shadow-sm border">
+                        <img src="./images/Musicbox.png" class="card-img-top p-3" alt="Soundbar">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-dark">Music Box</h5>
+                            <div class="star mb-2 text-warning">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><i
+                                    class="fa-regular fa-star"></i>
+                            </div>
+                            <h4 class="text-danger">$199.50</h4>
+                            <button type="button" class="btn btn-dark mt-2"><i class="fa fa-cart-shopping"></i> Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 product-card shadow-sm border">
+                        <img src="./images/ac.png" class="card-img-top p-3" alt="Air Purifier">
+                        <div class="card-body text-center">
+                            <h5 class="card-title text-dark">Smart Air Condition</h5>
+                            <div class="star mb-2 text-warning">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                            <h4 class="text-danger">$179.00</h4>
+                            <button type="button" class="btn btn-dark mt-2"><i class="fa fa-cart-shopping"></i> Add to
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-5">
+                <button class="btn btn-lg" style="background-color: #4b0082; color: white;">View All Products <i
+                        class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <hr>
+
+    <footer class="mt-5" style="background-color: #343a40; color: #adb5bd;">
+        <div class="container py-4 py-md-5">
+            <div class="row">
+                <div class="col-md-3 mb-3 mb-md-0">
+                    <h5 class="text-white mb-3">Electronic Shop</h5>
+                    <p style="font-size: 0.9rem;">Your source for the latest electronics. Quality products, competitive
+                        prices, and fast shipping.</p>
+                </div>
+
+                <div class="col-md-3 mb-3 mb-md-0">
+                    <h5 class="text-white mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-decoration-none" style="color: #adb5bd;">Home</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none" style="color: #adb5bd;">Shop All</a>
+                        </li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none" style="color: #adb5bd;">About Us</a>
+                        </li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none" style="color: #adb5bd;">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 mb-3 mb-md-0">
+                    <h5 class="text-white mb-3">Support</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-decoration-none" style="color: #adb5bd;">My Account</a>
+                        </li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none" style="color: #adb5bd;">Track
+                                Order</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none" style="color: #adb5bd;">Returns &
+                                Exchanges</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none" style="color: #adb5bd;">Privacy
+                                Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3">
+                    <h5 class="text-white mb-3">Follow Us</h5>
+                    <div class="social-icons fs-4">
+                        <a href="#" class="text-light me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="mt-4 mb-3" style="border-top: 1px solid #495057;">
+
+            <div class="text-center">
+                <p class="mb-0" style="font-size: 0.85rem;">&copy; 2025 Electronic Shop. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
